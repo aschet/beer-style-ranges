@@ -1,0 +1,70 @@
+# SPDX-FileCopyrightText: 2026 Thomas Ascher <thomas.ascher@gmx.at>
+#
+# SPDX-License-Identifier: MIT
+
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bsguide-parser"
+dynamic = ["version"]
+description = "Read the analytical ranges and the texts of beer styles from the PDFs of the BJCP, BA and EBS guides into CSV or JSON files"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Thomas Ascher", email = "thomas.ascher@gmx.at" }]
+keywords = ["beer", "beer styles", "BJCP", "Brewers Association", "European Beer Star", "pdf"]
+classifiers = [
+    "Intended Audience :: Science/Research",
+    "Operating System :: POSIX",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Source = "https://github.com/aschet/beer-style-ranges"
+
+[project.scripts]
+bsguide-parser = "bsguide_parser.__main__:main"
+
+[dependency-groups]
+dev = ["mypy>=1.10", "pytest>=8.0", "ruff>=0.5", "vulture>=2.11"]
+
+[tool.hatch.version]
+path = "src/bsguide_parser/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bsguide_parser"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/README.md", "/LICENSE"]
+
+[tool.pytest.ini_options]
+addopts = "--strict-markers --strict-config --import-mode=importlib"
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "C4", "SIM", "RUF"]
+
+[tool.ruff.lint.per-file-ignores]
+# The en dash and the minus sign are part of the notation of the guides.
+"*" = ["RUF001", "RUF002", "RUF003"]
+"tests/*" = ["B", "SIM"]
+
+[tool.mypy]
+files = ["src"]
+strict = true
+
+[tool.vulture]
+paths = ["src"]
+min_confidence = 80

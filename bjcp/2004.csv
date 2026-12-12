@@ -1,0 +1,81 @@
+name,group,og_min,og_max,oe_min,oe_max,fg_min,fg_max,ae_min,ae_max,ibu_min,ibu_max,srm_min,srm_max,ebc_min,ebc_max,abv_min,abv_max,abw_min,abw_max,note
+Lite American Lager,Light Lager,1.030,1.040,,,0.998,1.008,,,8,12,2,3,,,3.2,4.2,,,
+Standard American Lager,Light Lager,1.040,1.050,,,1.004,1.010,,,8,15,2,4,,,4.2,5.1,,,
+Premium American Lager,Light Lager,1.046,1.056,,,1.008,1.012,,,15,25,2,6,,,4.7,6,,,
+Munich Helles,Light Lager,1.045,1.051,,,1.008,1.012,,,16,22,3,5,,,4.7,5.4,,,
+Dortmunder Export,Light Lager,1.048,1.056,,,1.010,1.015,,,23,30,4,6,,,4.8,6.0,,,
+German Pilsner (Pils),Pilsner,1.044,1.050,,,1.008,1.013,,,25,45,2,5,,,4.4,5.2,,,
+Bohemian Pilsener,Pilsner,1.044,1.056,,,1.013,1.017,,,35,45,3.5,6,,,4.2,5.4,,,
+Classic American Pilsner,Pilsner,1.044,1.060,,,1.010,1.015,,,25,40,3,6,,,4.5,6,,,
+Vienna Lager,European Amber Lager,1.046,1.052,,,1.010,1.014,,,18,30,10,16,,,4.5,5.7,,,
+Oktoberfest/Märzen,European Amber Lager,1.050,1.056,,,1.012,1.016,,,20,28,7,14,,,4.8,5.7,,,
+Dark American Lager,Dark Lager,1.044,1.056,,,1.008,1.012,,,8,20,14,22,,,4.2,6,,,
+Munich Dunkel,Dark Lager,1.048,1.056,,,1.010,1.016,,,18,28,14,28,,,4.5,5.6,,,
+Schwarzbier (Black Beer),Dark Lager,1.046,1.052,,,1.010,1.016,,,22,32,17,30,,,4.4,5.4,,,open: srm
+Maibock/Helles Bock,Bock,1.064,1.072,,,1.011,1.018,,,23,35,6,11,,,6.3,7.4,,,open: ibu
+Traditional Bock,Bock,1.064,1.072,,,1.013,1.019,,,20,27,14,22,,,6.3,7.2,,,
+Doppelbock,Bock,1.072,1.096,,,1.016,1.024,,,16,26,6,25,,,7,10,,,open: og fg ibu abv
+Eisbock,Bock,1.078,1.120,,,1.020,1.035,,,25,35,18,30,,,9,14,,,open: og fg ibu srm abv
+Cream Ale,Light Hybrid Beer,1.042,1.055,,,1.006,1.012,,,15,20,2.5,5,,,4.2,5.6,,,
+Blonde Ale,Light Hybrid Beer,1.038,1.054,,,1.008,1.013,,,15,28,3,6,,,3.8,5.5,,,
+Kölsch,Light Hybrid Beer,1.044,1.050,,,1.007,1.011,,,20,30,3.5,5,,,4.4,5.2,,,
+American Wheat or Rye Beer,Light Hybrid Beer,1.040,1.055,,,1.008,1.013,,,15,30,3,6,,,4,5.5,,,
+Northern German Altbier,Amber Hybrid Beer,1.046,1.054,,,1.010,1.015,,,25,40,13,19,,,4.5,5.2,,,
+California Common Beer,Amber Hybrid Beer,1.048,1.054,,,1.011,1.014,,,30,45,10,14,,,4.5,5.5,,,
+Düsseldorf Altbier,Amber Hybrid Beer,1.046,1.054,,,1.010,1.015,,,35,50,13,17,,,4.5,5.2,,,
+Standard/Ordinary Bitter,English Pale Ale,1.032,1.040,,,1.007,1.011,,,25,35,4,14,,,3.2,3.8,,,
+Special/Best/Premium Bitter,English Pale Ale,1.040,1.048,,,1.008,1.012,,,25,40,5,16,,,3.8,4.6,,,
+Extra Special/Strong Bitter (English Pale Ale),English Pale Ale,1.048,1.060,,,1.010,1.016,,,30,50,6,18,,,4.6,6.2,,,open: og ibu
+Scottish Light 60/-,Scottish and Irish Ale,1.030,1.035,,,1.010,1.013,,,10,20,9,17,,,2.5,3.2,,,
+Scottish Heavy 70/-,Scottish and Irish Ale,1.035,1.040,,,1.010,1.015,,,10,25,9,17,,,3.2,3.9,,,
+Scottish Export 80/-,Scottish and Irish Ale,1.040,1.054,,,1.010,1.016,,,15,30,9,17,,,3.9,5.0,,,
+Irish Red Ale,Scottish and Irish Ale,1.044,1.060,,,1.010,1.014,,,17,28,9,18,,,4.0,6.0,,,
+Strong Scotch Ale,Scottish and Irish Ale,1.070,1.130,,,1.018,1.030,,,17,35,14,25,,,6.5,10,,,open: fg
+American Pale Ale,American Ale,1.045,1.060,,,1.010,1.015,,,30,45,5,14,,,4.5,6,,,open: ibu
+American Amber Ale,American Ale,1.045,1.060,,,1.010,1.015,,,25,40,10,17,,,4.5,6,,,open: ibu
+American Brown Ale,American Ale,1.045,1.060,,,1.010,1.016,,,20,40,18,35,,,4.3,6.2,,,open: ibu
+Mild,English Brown Ale,1.030,1.038,,,1.008,1.013,,,10,25,12,25,,,2.8,4.5,,,
+Southern English Brown,English Brown Ale,1.035,1.042,,,1.011,1.014,,,12,20,19,35,,,2.8,4.2,,,
+Northern English Brown Ale,English Brown Ale,1.040,1.052,,,1.008,1.013,,,20,30,12,22,,,4.2,5.4,,,
+Brown Porter,Porter,1.040,1.052,,,1.008,1.014,,,18,35,20,30,,,4,5.4,,,
+Robust Porter,Porter,1.048,1.065,,,1.012,1.016,,,25,50,22,35,,,4.8,6,,,open: ibu srm
+Baltic Porter,Porter,1.060,1.090,,,1.016,1.024,,,20,40,17,30,,,5.5,9.5,,,
+Dry Stout,Stout,1.036,1.050,,,1.007,1.011,,,30,45,25,40,,,4,5,,,open: srm
+Sweet Stout,Stout,1.042,1.056,,,1.010,1.023,,,25,40,30,40,,,4,6,,,open: srm
+Oatmeal Stout,Stout,1.048,1.065,,,1.010,1.018,,,25,40,22,40,,,4.2,5.9,,,open: srm
+Foreign Extra Stout,Stout,1.056,1.075,,,1.010,1.018,,,30,70,30,40,,,5.5,8,,,open: srm
+American Stout,Stout,1.050,1.075,,,1.010,1.022,,,35,75,30,40,,,5,7,,,open: srm
+Russian Imperial Stout,Stout,1.075,1.095,,,1.018,1.030,,,50,90,30,40,,,8,12,,,open: og fg ibu srm abv
+English IPA,India Pale Ale (Ipa),1.050,1.075,,,1.010,1.018,,,40,60,8,14,,,5,7.5,,,
+American IPA,India Pale Ale (Ipa),1.056,1.075,,,1.010,1.018,,,40,60,6,15,,,5.5,7.5,,,open: ibu
+Imperial IPA,India Pale Ale (Ipa),1.075,1.090,,,1.012,1.020,,,60,100,8,15,,,7.5,10,,,open: og ibu abv
+Weizen/Weissbier,German Wheat and Rye Beer,1.044,1.052,,,1.010,1.014,,,8,15,2,8,,,4.3,5.6,,,
+Dunkelweizen,German Wheat and Rye Beer,1.044,1.056,,,1.010,1.014,,,10,18,14,23,,,4.3,5.6,,,
+Weizenbock,German Wheat and Rye Beer,1.064,1.080,,,1.015,1.022,,,15,30,12,25,,,6.5,8.0,,,open: og abv
+Roggenbier (German Rye Beer),German Wheat and Rye Beer,1.046,1.056,,,1.010,1.014,,,10,20,14,19,,,4.5,6,,,
+Witbier,Belgian and French Ale,1.044,1.052,,,1.008,1.012,,,10,20,2,4,,,4.5,5.5,,,
+Belgian Pale Ale,Belgian and French Ale,1.048,1.054,,,1.010,1.014,,,20,30,8,14,,,4.8,5.5,,,
+Saison,Belgian and French Ale,1.048,1.080,,,1.010,1.016,,,25,45,5,12,,,5,8.5,,,
+Bière de Garde,Belgian and French Ale,1.060,1.080,,,1.012,1.018,,,20,30,6,19,,,6,8,,,
+Belgian Specialty Ale,Belgian and French Ale,,,,,,,,,,,,,,,,,,,
+Berliner Weisse,Sour Ale,1.028,1.032,,,1.004,1.006,,,3,8,2,3,,,2.8,3.6,,,
+Flanders Red Ale,Sour Ale,1.046,1.054,,,1.008,1.016,,,15,25,10,16,,,5,5.5,,,
+Flanders Brown Ale/Oud Bruin,Sour Ale,1.043,1.077,,,1.012,1.016,,,15,25,15,20,,,4,8,,,
+Straight (Unblended) Lambic,Sour Ale,1.040,1.054,,,1.000,1.010,,,,10,3,7,,,5,6.5,,,
+Gueuze,Sour Ale,1.040,1.060,,,1.000,1.006,,,,10,3,7,,,5,8,,,
+Fruit Lambic,Sour Ale,1.040,1.060,,,1.000,1.010,,,,10,3,7,,,5,7,,,
+Belgian Blond Ale,Belgian Strong Ale,1.062,1.075,,,1.008,1.016,,,20,30,4,6,,,6,7.5,,,
+Belgian Dubbel,Belgian Strong Ale,1.062,1.075,,,1.010,1.018,,,15,25,10,14,,,6,7.5,,,
+Belgian Tripel,Belgian Strong Ale,1.075,1.085,,,1.010,1.016,,,25,38,4.5,6,,,7.5,9,,,
+Belgian Golden Strong Ale,Belgian Strong Ale,1.070,1.095,,,1.010,1.016,,,25,35,4,6,,,7.5,10,,,
+Belgian Dark Strong Ale,Belgian Strong Ale,1.075,1.110,,,1.010,1.024,,,15,25,12,20,,,8,12,,,open: og ibu abv
+Old Ale,Strong Ale,1.060,1.090,,,1.015,1.022,,,30,60,10,22,,,6,9,,,open: og fg ibu srm abv
+English Barleywine,Strong Ale,1.080,1.120,,,1.018,1.030,,,35,70,8,22,,,8,12,,,open: og fg abv
+American Barleywine,Strong Ale,1.080,1.120,,,1.016,1.030,,,50,120,10,19,,,8,12,,,open: og fg ibu abv
+Fruit Beer,Fruit Beer,,,,,,,,,,,,,,,,,,,
+"Spice, Herb, or Vegetable Beer",Spice/Herb/Vegetable Beer,,,,,,,,,,,,,,,,,,,
+Christmas/Winter Specialty Spiced Beer,Spice/Herb/Vegetable Beer,,,,,,,,,,,,,,,,,,,
+Classic Rauchbier,Smoke-Flavored and Wood-Aged Beer,1.050,1.056,,,1.012,1.016,,,20,30,14,22,,,4.8,6,,,open: srm
+Other Smoked Beer,Smoke-Flavored and Wood-Aged Beer,,,,,,,,,,,,,,,,,,,
+Wood-Aged Beer,Smoke-Flavored and Wood-Aged Beer,,,,,,,,,,,,,,,,,,,
+Specialty Beer,Specialty Beer,,,,,,,,,,,,,,,,,,,
